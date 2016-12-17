@@ -1,0 +1,1 @@
+Genera Documentation from Home Assistant can be found [here](https://home-assistant.io/getting-started/z-wave/)
