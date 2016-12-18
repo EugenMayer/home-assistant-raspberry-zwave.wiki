@@ -1,3 +1,3 @@
 Getting on board
 
-1. [[Raspberry-OS-installation]]
+1. [[1.-Raspberry-Pi---OS-installation]]
